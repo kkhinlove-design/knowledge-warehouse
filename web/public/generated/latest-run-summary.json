@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:58:05",
+  "generated_at": "2026-12-03T21:55:40",
   "item_count": 10,
   "pdf_backed_count": 5,
   "sources": [
@@ -34,8 +34,8 @@
     {
       "source_id": "jthink",
       "source_name": "전북연구원 포커스 J",
-      "status": "OK",
-      "note": "정상 수집",
+      "status": "WARN",
+      "note": "HTTPSConnectionPool(host='www.jthink.kr', port=443): Max retries exceeded with url: /jthink/2022/inner.php?sMenu=B4000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))",
       "item_count": 0
     }
   ]
