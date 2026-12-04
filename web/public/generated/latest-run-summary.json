@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-03T21:55:40",
-  "item_count": 10,
-  "pdf_backed_count": 5,
+  "generated_at": "2026-12-04T11:22:12",
+  "item_count": 0,
+  "pdf_backed_count": 0,
   "sources": [
     {
       "source_id": "korea_briefing",
       "source_name": "대한민국 정책브리핑",
-      "status": "OK",
-      "note": "정상 수집",
-      "item_count": 5
+      "status": "WARN",
+      "note": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "item_count": 0
     },
     {
       "source_id": "gzone",
@@ -27,9 +27,9 @@
     {
       "source_id": "krivet",
       "source_name": "KRIVET",
-      "status": "OK",
-      "note": "정상 수집",
-      "item_count": 5
+      "status": "WARN",
+      "note": "HTTPSConnectionPool(host='www.krivet.re.kr', port=443): Read timed out. (read timeout=30)",
+      "item_count": 0
     },
     {
       "source_id": "jthink",
