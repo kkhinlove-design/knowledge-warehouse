@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T11:22:12",
-  "item_count": 0,
+  "generated_at": "2026-12-05T03:58:26",
+  "item_count": 5,
   "pdf_backed_count": 0,
   "sources": [
     {
@@ -27,9 +27,9 @@
     {
       "source_id": "krivet",
       "source_name": "KRIVET",
-      "status": "WARN",
-      "note": "HTTPSConnectionPool(host='www.krivet.re.kr', port=443): Read timed out. (read timeout=30)",
-      "item_count": 0
+      "status": "OK",
+      "note": "정상 수집",
+      "item_count": 5
     },
     {
       "source_id": "jthink",
