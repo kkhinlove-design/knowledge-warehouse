@@ -250,6 +250,8 @@
     "korea_briefing::2025년 다문화 인구동태 통계",
     "korea_briefing::2026 가을호 고용이슈",
     "korea_briefing::2026년 10월 소비자물가동향",
+    "korea_briefing::2026년 10월 온라인쇼핑동향",
+    "korea_briefing::2026년 11월 소비자물가동향",
     "korea_briefing::2026년 1월 산업활동동향",
     "korea_briefing::2026년 1월 온라인쇼핑동향",
     "korea_briefing::2026년 2/4분기(5월기준) 임금근로 일자리동향",
@@ -261,15 +263,18 @@
     "korea_briefing::2026년 제19호 데이터로 보는 디지털새싹 5년(2022~2026) : 누적 110만 명, 무엇이 달라졌나",
     "korea_briefing::AI 에이전트 시대의 생존 매뉴얼",
     "korea_briefing::개인정보의 안전성 확보조치 기준 안내서",
+    "korea_briefing::고령자 삶의 질 2026 보고서",
     "korea_briefing::국민 삶의 질 2025 보고서",
     "korea_briefing::모두의 정책 K-희망사다리 2026",
     "korea_briefing::법정감염병 진단검사 통합지침 제5판",
     "korea_briefing::부여 왕릉원 3·4호분 발굴조사보고서",
     "korea_briefing::생활 속 환경분쟁 이야기",
     "korea_briefing::에이전틱 AI 제로트러스트 안내서",
+    "korea_briefing::올바른 HACCP 관리를 위한 김가공품 제조 가이드라인",
     "korea_briefing::저평량 한지 자료집",
     "korea_briefing::전통 단청 채색 도감(현미경분석자료집)",
     "korea_briefing::최신 AI 10대 핵심 기술 가이드북",
+    "korea_briefing::해양 출수 도자기 보존처리 매뉴얼",
     "korea_briefing::홀로바이옴 정보 기반 송이 및 천마의 기능성 미생물 소재 개발 연구",
     "krivet::2025 KRIVET 연차보고서",
     "krivet::2026 KRIVET 데이터워크숍 자료집",
@@ -300,5 +305,5 @@
     "krivet::한국교육고용패널조사Ⅱ 기초통계분석보고서(2025) : 제8차년도(2024) 자료 분석",
     "krivet::한국직업능력연구원 개원 29주년 기념 심포지엄 자료집"
   ],
-  "updated_at": "2026-12-07T03:53:40"
+  "updated_at": "2026-12-08T07:59:08"
 }
