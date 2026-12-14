@@ -1,13 +1,13 @@
 ---
 title: 정책·연구 보고서 실무형 브리프
-generated_at: 2026-12-13 09:51:00
+generated_at: 2026-12-14 10:19:52
 style: practical
 source_count: 5
 item_count: 5
 new_item_count: 0
 ---
 
-# 정책·연구 보고서 브리프 (2026-12-13)
+# 정책·연구 보고서 브리프 (2026-12-14)
 
 ## 한눈에 보기
 - 이번 업데이트에서 가장 많이 보인 주제는 `고용·교육`이며, 총 2건이 감지되었습니다.
@@ -15,11 +15,11 @@ new_item_count: 0
 - 가장 활발한 공급원은 `KRIVET`로, 이번 회차에 5건이 반영되었습니다.
 
 ## 수집 상태
-- `대한민국 정책브리핑`: WARN (0건) - HTTPSConnectionPool(host='www.korea.kr', port=443): Max retries exceeded with url: /archive/expDocMainList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.korea.kr', port=443) at 0x7b72635d2a50>, 'Connection to www.korea.kr timed out. (connect timeout=30)'))
+- `대한민국 정책브리핑`: WARN (0건) - ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 - `G-Zone`: WARN (0건) - HTTPConnectionPool(host='gzone.kr', port=80): Max retries exceeded with url: /gzone/gZoneMain.do (Caused by NameResolutionError("HTTPConnection(host='gzone.kr', port=80): Failed to resolve 'gzone.kr' ([Errno -3] Temporary failure in name resolution)"))
-- `PRISM`: WARN (0건) - HTTPSConnectionPool(host='www.prism.go.kr', port=443): Max retries exceeded with url: /homepage/asmt/list (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.prism.go.kr', port=443) at 0x7b7260c2c890>, 'Connection to www.prism.go.kr timed out. (connect timeout=30)'))
+- `PRISM`: OK (0건) - 접속은 성공했지만 차단 정책 또는 동적 로딩 때문에 목록 추출 규칙 보강이 필요합니다.
 - `KRIVET`: OK (5건) - 정상 수집
-- `전북연구원 포커스 J`: WARN (0건) - HTTPSConnectionPool(host='www.jthink.kr', port=443): Max retries exceeded with url: /jthink/2022/inner.php?sMenu=B4000 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))
+- `전북연구원 포커스 J`: WARN (0건) - ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 
 ## 오늘의 핵심 업데이트
 ### 실업자 직업훈련 성과지수 개발 및 타당성 분석 연구
