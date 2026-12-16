@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:19:12",
+  "generated_at": "2026-12-16T10:01:04",
   "item_count": 5,
   "pdf_backed_count": 0,
   "sources": [
@@ -14,7 +14,7 @@
       "source_id": "gzone",
       "source_name": "G-Zone",
       "status": "WARN",
-      "note": "HTTPConnectionPool(host='gzone.kr', port=80): Max retries exceeded with url: /gzone/gZoneMain.do (Caused by NameResolutionError(\"HTTPConnection(host='gzone.kr', port=80): Failed to resolve 'gzone.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "note": "HTTPSConnectionPool(host='gzone.nls.go.kr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gzone.nls.go.kr', port=443): Failed to resolve 'gzone.nls.go.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "item_count": 0
     },
     {
