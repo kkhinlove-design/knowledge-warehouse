@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T10:01:04",
-  "item_count": 5,
+  "generated_at": "2026-12-17T02:57:13",
+  "item_count": 10,
   "pdf_backed_count": 0,
   "sources": [
     {
@@ -13,9 +13,9 @@
     {
       "source_id": "gzone",
       "source_name": "G-Zone",
-      "status": "WARN",
-      "note": "HTTPSConnectionPool(host='gzone.nls.go.kr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='gzone.nls.go.kr', port=443): Failed to resolve 'gzone.nls.go.kr' ([Errno -3] Temporary failure in name resolution)\"))",
-      "item_count": 0
+      "status": "OK",
+      "note": "정상 수집",
+      "item_count": 5
     },
     {
       "source_id": "prism",
