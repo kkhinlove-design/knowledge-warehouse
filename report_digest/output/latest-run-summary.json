@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T02:31:28",
-  "item_count": 5,
+  "generated_at": "2026-12-29T04:30:05",
+  "item_count": 0,
   "pdf_backed_count": 0,
   "sources": [
     {
@@ -27,9 +27,9 @@
     {
       "source_id": "krivet",
       "source_name": "KRIVET",
-      "status": "OK",
-      "note": "정상 수집",
-      "item_count": 5
+      "status": "WARN",
+      "note": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "item_count": 0
     },
     {
       "source_id": "jthink",
